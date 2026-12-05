@@ -263,15 +263,34 @@ A collaborative project bringing together game design, programming, digital art,
 
 ---
 
-## Play the Game
+
+## Play the Game | 遊戲下載
+
+<div align="center">
+
+[![Download Game](https://img.shields.io/badge/Download%20Game-Windows%20PC-238636?style=for-the-badge&logo=github)](https://github.com/Loo0220/Whisper-of-the-heart-/releases/latest)
+
+**Free to Play · Traditional Chinese · 10–20 Minutes**
+
+</div>
 
 ### System & Hardware Requirements
 
-- **Platform:** PC
-- **Microphone:** Required for voice interaction
-- **Game Controller:** Required for gameplay
-- **Game Language:** Traditional Chinese (繁體中文)
-- **Estimated Playtime:** 10–20 minutes
+- **Platform:** Windows PC
+- **Microphone:** Required
+- **Game Controller:** Required
+- **Language:** Traditional Chinese (繁體中文)
+
+### Installation
+
+1. Download the ZIP file from the latest release.
+2. Extract all files into a folder.
+3. Connect your microphone and controller.
+4. Launch the game executable (.exe).
+
+[View All Releases | 查看所有遊戲版本](https://github.com/Loo0220/Whisper-of-the-heart-/releases)
+
+
 
 <!-- INSERT GAME DOWNLOAD LINK WHEN AVAILABLE -->
 
